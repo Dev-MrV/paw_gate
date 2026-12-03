@@ -1,5 +1,13 @@
 # Paws Gate
 
+[![Flutter](https://img.shields.io/badge/Flutter-3.38%2B-02569B?logo=flutter&logoColor=white)](https://flutter.dev)
+[![Dart](https://img.shields.io/badge/Dart-3.10.4-0175C2?logo=dart&logoColor=white)](https://dart.dev)
+[![Android](https://img.shields.io/badge/Android-API%2024%2B-3DDC84?logo=android&logoColor=white)](https://developer.android.com)
+[![TensorFlow Lite](https://img.shields.io/badge/TensorFlow%20Lite-On--Device%20AI-FF6F00?logo=tensorflow&logoColor=white)](#ai-breed-model--how-it-works-on-mobile)
+[![FastAPI](https://img.shields.io/badge/FastAPI-0.136.3-009688?logo=fastapi&logoColor=white)](dog_model/app.py)
+[![Repo Size](https://img.shields.io/github/repo-size/Dev-MrV/paw_gate)](https://github.com/Dev-MrV/paw_gate)
+[![Last Commit](https://img.shields.io/github/last-commit/Dev-MrV/paw_gate)](https://github.com/Dev-MrV/paw_gate/commits/main)
+
 All-in-one Flutter companion app for dog shopping, Tele-Vet consultations, pet health & vaccination tracking, nearby pet-care discovery, community advice, and offline AI dog breed scanning.
 
 ---
